@@ -1,5 +1,5 @@
 # <h1 align="center">Laporan Praktikum Modul 9 & 10 - Struktur Data</h1>
-<p align="center">Filanda Yusran Triahnaf - 109082500144</p>
+<p align="center">Dani Wahyu Ramadan - 109082500070</p>
 
 ## Dasar Teori
 ### A. Rekursif
@@ -698,7 +698,8 @@ int main() {
 ### Output Unguided 1 :
 
 
-<img width="1920" height="1080" alt="no1" src="https://github.com/user-attachments/assets/eeb9a88b-629c-484f-89b7-a31218617034" />
+<img width="1920" height="1080" alt="Nomor 1" src="https://github.com/user-attachments/assets/1ff13f8a-20de-4cb6-bcba-cb7263ccdc7c" />
+
 
 
 
@@ -841,7 +842,8 @@ int main() {
 
 ### Output Unguided 2 :
 
-<img width="1920" height="1080" alt="no2" src="https://github.com/user-attachments/assets/f51e69a9-4135-41ff-8089-34c4907cb24b" />
+<img width="1917" height="1078" alt="Nomor 2" src="https://github.com/user-attachments/assets/3b007858-798c-49cf-8361-d4d3c6e19185" />
+
 
 
 
@@ -1007,12 +1009,11 @@ int main() {
 
 ### Output Unguided 3 :
 
-<img width="1920" height="1080" alt="no3" src="https://github.com/user-attachments/assets/a271f65f-bc59-4f68-baf8-1fc7d5b413b7" />
-
+<img width="1917" height="1078" alt="Nomor 3" src="https://github.com/user-attachments/assets/e632b2fe-ef1e-46c6-a01d-774869aaf9f0" />
 
 
 penjelasan unguided 3 :
-Menambahkan prosedur traversal Pre-Order (Root - Kiri - Kanan) dan Post-Order (Kiri - Kanan - Root) untuk menampilkan urutan kunjungan node yang berbeda dari struktur BST yang sama.
+Menambahkan prosedur traversal Pre-Order Root - Kiri - Kanan dan Post-Order Kiri - Kanan - Root untuk menampilkan urutan kunjungan node yang berbeda dari struktur BST yang sama.
 
 
 
