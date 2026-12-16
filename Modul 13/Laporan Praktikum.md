@@ -1419,6 +1419,7 @@ int main() {
 
 
 ### Output Unguided 1 :
+<img width="1917" height="1078" alt="Screenshot 2026-12-16 200225" src="https://github.com/user-attachments/assets/e79c6b70-3ddb-483e-b34c-c7bb3212eb39" />
 
 
 
@@ -1680,6 +1681,8 @@ int main() {
 
 
 ### Output Unguided 2 :
+<img width="1917" height="1078" alt="Screenshot 2026-12-16 200349" src="https://github.com/user-attachments/assets/dacc4025-9920-4786-ab12-f3d62fe8180b" />
+
 
 
 
