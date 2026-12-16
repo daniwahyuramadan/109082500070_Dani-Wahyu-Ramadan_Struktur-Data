@@ -1,5 +1,5 @@
-# <h1 align="center">Laporan Praktikum Modul 13  - Struktur Data</h1>
-<p align="center">Dani Wahyu Ramadan- 109082500070</p>
+# <h1 align="center">Laporan Praktikum Modul 13 - Struktur Data</h1>
+<p align="center">Dani Wahyu Ramadan - 109082500070</p>
 
 ## Dasar Teori
 ### A. Multi Linked List
